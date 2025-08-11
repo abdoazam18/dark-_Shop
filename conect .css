@@ -1,0 +1,55 @@
+
+    .form-container {
+      max-width: 700px;
+      margin: auto;
+    }
+
+    h2 {
+      margin-bottom: 30px;
+    }
+
+    .row {
+      display: flex;
+      gap: 20px;
+    }
+
+    .row input {
+      flex: 1;
+    }
+
+    input, textarea {
+      width: 100%;
+      padding: 12px;
+      background-color: black;
+      color: rgb(45, 43, 43);
+      border: 1px solid #181717;
+      margin-bottom: 5px;
+    }
+
+    textarea {
+      height: 200px;
+      resize: none;
+    }
+
+    button {
+      background-color: #00aaff;
+      color: rgb(26, 25, 25);
+      padding: 10px 25px;
+      border: none;
+      cursor: pointer;
+      font-weight: bold;
+      border-radius: 4px;
+      margin-top: 15px;
+    }
+
+    .error {
+      color: red;
+      font-size: 13px;
+      margin-bottom: 10px;
+    }
+
+    @media (max-width: 600px) {
+      .row {
+        flex-direction: column;
+      }
+    }
